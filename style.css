@@ -1,0 +1,3 @@
+crazygl-hero[data-crazygl="mousewavetext"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="mousewavetext"] .crazygl-mwt-h { display: inline-flex; flex-wrap: nowrap; justify-content: center; line-height: 1.2; letter-spacing: -0.02em; max-width: 96%; }
+crazygl-hero[data-crazygl="mousewavetext"] .crazygl-mwt-c { display: inline-block; min-width: 0.18em; will-change: transform; transition: transform 110ms ease-out; }

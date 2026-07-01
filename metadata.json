@@ -1,0 +1,166 @@
+{
+	"name": "Mouse Wave Text",
+	"slug": "mousewavetext",
+	"version": 2,
+	"description": "A wave travels along the heading following the cursor \u2014 each letter pops up as the wave passes, then settles back. Switch to auto mode for a hands-off demo.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"wave",
+		"cursor",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": false,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/mousewavetext.png",
+	"install": {
+		"package": "@crazygl/hero-mousewavetext"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": true,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": true,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"pointer"
+		],
+		"interactivity": "pointer"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "text",
+						"default": "ride the wave"
+					}
+				]
+			},
+			{
+				"label": "Driver",
+				"fields": [
+					{
+						"id": "mode",
+						"label": "Wave driver",
+						"type": "select",
+						"default": "pointer",
+						"options": [
+							{
+								"label": "Pointer",
+								"value": "pointer"
+							},
+							{
+								"label": "Auto (animated)",
+								"value": "auto"
+							}
+						],
+						"description": "Choose what controls the wave. Pointer = follows the cursor; Auto = oscillates on its own."
+					}
+				]
+			},
+			{
+				"label": "Wave",
+				"fields": [
+					{
+						"id": "amplitude",
+						"label": "Wave height (px)",
+						"type": "slider",
+						"default": 36,
+						"min": 4,
+						"max": 100,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "spread",
+						"label": "Wave spread (chars)",
+						"type": "slider",
+						"default": 4,
+						"min": 1,
+						"max": 12,
+						"step": 0.5
+					},
+					{
+						"id": "autoSpeed",
+						"label": "Auto speed",
+						"type": "slider",
+						"default": 1.0,
+						"min": 0.1,
+						"max": 4,
+						"step": 0.05,
+						"description": "Oscillation rate when driver is Auto."
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "textColor",
+						"label": "Text colour",
+						"type": "color",
+						"default": "#ffffff"
+					},
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 110,
+						"min": 24,
+						"max": 240,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 700,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}
